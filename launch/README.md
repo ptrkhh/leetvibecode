@@ -73,8 +73,9 @@ deliberately smaller:
   are separate from `../challenges`: `merge-intervals` exists only here, and
   `lru-cache` and `rate-limiter` have their own tests, follow-ups and par
   budgets. Scores here and in the MVP are not comparable.
-- Its own model list in `lib/models.ts`. Three of the four models named in
-  `../challenges/*/challenge.yaml` are no longer listed on OpenRouter.
+- Its own model list in `lib/models.ts`. Since 2026-12-05 the MVP's
+  `../challenges/*/challenge.yaml` and `../web/prisma/runSeed.ts` use the same
+  four models; three of the MVP's original four were retired from OpenRouter.
 - One Next.js app on Vercel, with Supabase for the waitlist. No FastAPI judge,
   no Prisma, no NextAuth.
 - The models are told to answer with one Python code block, so a first-time

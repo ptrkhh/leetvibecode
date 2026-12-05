@@ -27,7 +27,7 @@ interface: |
       the dicts inside it.
       """
 parTokens: 7000
-models: [qwen/qwen-2.5-7b-instruct, meta-llama/llama-3.1-8b-instruct, mistralai/mistral-7b-instruct, google/gemma-2-9b-it]
+models: [microsoft/phi-4, meta-llama/llama-3.1-8b-instruct, mistralai/ministral-8b-2512, google/gemma-3-12b-it]
 followup:
   prompt: |
     Extend `query` with grouping and aggregation:
