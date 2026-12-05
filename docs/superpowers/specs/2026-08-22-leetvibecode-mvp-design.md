@@ -103,7 +103,7 @@ difficulty: medium
 brief: <markdown shown to players>
 interface: <exact signatures/docstrings shown to models>
 parTokens: 2500
-models: [qwen2.5-7b, llama3.1-8b, mistral-7b, gemma2-9b]
+models: [microsoft/phi-4, meta-llama/llama-3.1-8b-instruct, mistralai/ministral-8b-2512, google/gemma-3-12b-it]  # 2026-12-05: qwen2.5-7b, mistral-7b and gemma2-9b were retired from OpenRouter
 followup:
   prompt: "<standardized extension request>"
 ```

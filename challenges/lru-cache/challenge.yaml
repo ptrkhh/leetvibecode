@@ -22,7 +22,7 @@ interface: |
           entry, overwriting any existing value for that key. If this would
           exceed `capacity`, evict the least recently used entry first."""
 parTokens: 6000
-models: [qwen/qwen-2.5-7b-instruct, meta-llama/llama-3.1-8b-instruct, mistralai/mistral-7b-instruct, google/gemma-2-9b-it]
+models: [microsoft/phi-4, meta-llama/llama-3.1-8b-instruct, mistralai/ministral-8b-2512, google/gemma-3-12b-it]
 followup:
   prompt: |
     Extend the cache with per-entry expiry: `put(key, value, ttl_s=None)`.

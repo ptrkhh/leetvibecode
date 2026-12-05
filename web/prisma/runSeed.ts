@@ -4,10 +4,10 @@ import type { PrismaClient } from "@prisma/client";
 import { loadChallengeDir } from "./loadChallenge";
 
 export const MODELS = [
-  { openrouterId: "qwen/qwen-2.5-7b-instruct", displayName: "Qwen 2.5 7B", sizeTier: "small" },
+  { openrouterId: "microsoft/phi-4", displayName: "Phi-4", sizeTier: "small" },
   { openrouterId: "meta-llama/llama-3.1-8b-instruct", displayName: "Llama 3.1 8B", sizeTier: "small" },
-  { openrouterId: "mistralai/mistral-7b-instruct", displayName: "Mistral 7B", sizeTier: "small" },
-  { openrouterId: "google/gemma-2-9b-it", displayName: "Gemma 2 9B", sizeTier: "small" },
+  { openrouterId: "mistralai/ministral-8b-2512", displayName: "Ministral 8B", sizeTier: "small" },
+  { openrouterId: "google/gemma-3-12b-it", displayName: "Gemma 3 12B", sizeTier: "small" },
 ];
 
 // `prisma` is injected (rather than constructed here) so tests can supply a

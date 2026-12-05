@@ -13,7 +13,7 @@ brief: |
 interface: |
   def add(a, b): ...
 parTokens: 100
-models: [qwen/qwen-2.5-7b-instruct]
+models: [microsoft/phi-4]
 followup:
   prompt: |
     Now support three numbers.
@@ -48,7 +48,7 @@ describe("loadChallengeDir", () => {
         difficulty: "easy",
         parTokens: 100,
         followupPrompt: "Now support three numbers.\n",
-        models: ["qwen/qwen-2.5-7b-instruct"],
+        models: ["microsoft/phi-4"],
         referenceMs: 12.5,
         status: "published",
       },

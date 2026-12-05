@@ -22,7 +22,7 @@ function writeChallenge(name: string, fields: Record<string, unknown> = {}) {
   writeFileSync(join(base, "challenge.yaml"), stringify({
     slug: name, title: name, difficulty: "easy", brief: "brief",
     interface: "def f(): ...", parTokens: 100,
-    models: ["qwen/qwen-2.5-7b-instruct"], followup: { prompt: "followup" },
+    models: ["microsoft/phi-4"], followup: { prompt: "followup" },
     ...fields,
   }));
   writeFileSync(join(base, "challenge.lock.json"), JSON.stringify({ referenceMs: 10 }));
@@ -34,7 +34,7 @@ function writeUnlockedChallenge(name: string) {
   writeFileSync(join(base, "challenge.yaml"), stringify({
     slug: name, title: name, difficulty: "easy", brief: "brief",
     interface: "def f(): ...", parTokens: 100,
-    models: ["qwen/qwen-2.5-7b-instruct"], followup: { prompt: "followup" },
+    models: ["microsoft/phi-4"], followup: { prompt: "followup" },
   }));
   // deliberately no challenge.lock.json
 }
@@ -86,7 +86,7 @@ describe("runSeed", () => {
   // failure loadChallengeDir structurally cannot see coming.
   describe("R49 -- a DB-level failure on one challenge must not take down the run", () => {
     it("reports the failing upsert as an ERROR line and still publishes a later valid challenge", async () => {
-      writeChallenge("aaa-bad-models", { models: [123, "qwen/qwen-2.5-7b-instruct"] });
+      writeChallenge("aaa-bad-models", { models: [123, "microsoft/phi-4"] });
       writeChallenge("zzz-valid");
       const prisma = mockPrisma({ upsertRejectsFor: new Set(["aaa-bad-models"]) });
       const errSpy = vi.spyOn(console, "error").mockImplementation(() => {});
