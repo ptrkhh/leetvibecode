@@ -1,6 +1,6 @@
 # LeetVibeCode
 
-**Retired in December 2026.** LeetVibeCode's idea, measuring what a developer adds to AI on a real task, lives on as the work test at [Authentyc](https://www.authentyc.ai). The site now redirects there, and this repository is archived.
+**This first version is retired.** LeetVibeCode is coming back as coding challenges you solve with any AI, scored by hidden tests next to what AI alone scores on the same challenge. The new version is being built in the [Authentyc repository](https://github.com/ptrkhh/authentyc); Authentyc shows employers the LeetVibeCode results of developers who choose to be open to work. This repository is archived for reference.
 
 Next.js web app + Python FastAPI judge service sharing one Postgres.
 
