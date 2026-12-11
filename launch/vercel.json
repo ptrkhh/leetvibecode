@@ -1,5 +1,1 @@
-{
-  "redirects": [
-    { "source": "/(.*)", "destination": "https://www.authentyc.ai/?utm_source=leetvibecode", "permanent": false }
-  ]
-}
+{"redirects":[{"source":"/(.*)","destination":"https://leetvibecode.authentyc.ai/?utm_source=leetvibecode","permanent":false}]}
